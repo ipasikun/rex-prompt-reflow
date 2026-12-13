@@ -1,0 +1,25 @@
+case,initial_row,initial_col,initial_text,resized_row,resized_col,resized_text,repainted_row,repainted_col,repainted_text
+fresh,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\nNEW\n>
+cleared,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\nNEW\n>
+soft reset,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\nNEW\n>
+full reset,3,3,OUT\nOLD\n>,3,3,OUT,3,3,OUT\nNEW\n>
+off then full reset,3,3,OUT\nOLD\n>,3,3,OUT,3,3,OUT\nNEW\n>
+full reset then off,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\nNEW\n>
+off then soft reset,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\nNEW\n>
+on then soft reset,3,3,OUT\nOLD\n>,3,3,OUT,3,3,OUT\nNEW\n>
+on then off,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\nNEW\n>
+off then on,3,3,OUT\nOLD\n>,3,3,OUT,3,3,OUT\nNEW\n>
+alt buffer round trip,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\nNEW\n>
+full reset then clear,3,3,OUT\nOLD\n>,3,3,OUT,3,3,OUT\nNEW\n>
+fish default,2,3,~\n❯,3,3,~\n\n❯,3,3,~\n~\n❯
+fish after full reset,2,3,~\n❯,2,3,,2,3,~\n❯
+fish after clear,2,3,~\n❯,3,3,~\n\n❯,3,3,~\n~\n❯
+fish after full reset with off,2,3,~\n❯,3,3,~\n\n❯,3,3,~\n~\n❯
+unmarked after full reset,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\nNEW\n>
+full reset no repaint,3,3,OUT\nOLD\n>,3,3,OUT,3,3,OUT
+fresh no repaint,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\n\n>
+full reset redraw=last,3,3,OUT\nOLD\n>,4,3,OUT\nOLD,4,3,OUT\nOLD\nNEW\n>
+full reset redraw=0,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\nNEW\n>
+full reset explicit A/B,3,3,OUT\nOLD\n>,3,3,OUT,3,3,OUT\nNEW\n>
+full reset output C,3,10,OUT\nOLD\n> RUNNING,4,10,OUT\nOLD\n\n> RUNNING,4,10,OUT\nOLD\n\n> RUNNING
+full reset then no option flat,3,3,OUT\nOLD\n>,3,3,OUT,3,3,OUT

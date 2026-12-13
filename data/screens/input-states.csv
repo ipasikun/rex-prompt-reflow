@@ -1,0 +1,7 @@
+frame,shell,input_x,redraw,width_before,width_after,height,paths,buffer,sha256
+F0.jpg,fish,72,omitted,80,75,34,1,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,cd333b37fa666641435b85bf9ed87d2b180077ef58e615767a33a0ada8c60eb7
+F1.jpg,fish,73,omitted,80,75,34,2,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,74b8624028d1bce5ad1ace48376ce0130391ec590f94d66c8ab3d9d933409c0c
+F2.jpg,fish,73,1,80,75,34,1,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,19770aa1515bc3b7c21a2fee0651f62f775de3d0d421fee736677ffc3ab49068
+Z0.jpg,zsh,72,omitted,80,75,34,1,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,485435a8af148d1f54b428b2693ab39544e79560dadd8b5a958fabd5b2d51ff2
+Z1.jpg,zsh,73,omitted,80,75,34,2,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,f39bf133ee955835c56793613cc74df9e897ae6e0d884f907914294695372943
+Z2.jpg,zsh,73,1,80,75,34,1,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,a3c0b723c4e96e67d67aee3fe67a901b15da6ee55095503a0f1b6abf20d5bb66

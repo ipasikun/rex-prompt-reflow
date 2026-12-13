@@ -1,0 +1,25 @@
+case,initial_row,initial_col,initial_text,resized_row,resized_col,resized_text,repainted_row,repainted_col,repainted_text
+previous omitted,5,3,prior> ok\nsaved output\nOUT\nOLD\n>,6,3,prior> ok\nsaved output\nOUT\nOLD\n\n>,6,3,prior> ok\nsaved output\nOUT\nOLD\nNEW\n>
+previous enabled,5,3,prior> ok\nsaved output\nOUT\nOLD\n>,5,3,prior> ok\nsaved output\nOUT,5,3,prior> ok\nsaved output\nOUT\nNEW\n>
+previous enabled then off,5,3,prior> ok\nsaved output\nOUT\nOLD\n>,6,3,prior> ok\nsaved output\nOUT\nOLD\n\n>,6,3,prior> ok\nsaved output\nOUT\nOLD\nNEW\n>
+previous disabled then on,5,3,prior> ok\nsaved output\nOUT\nOLD\n>,5,3,prior> ok\nsaved output\nOUT,5,3,prior> ok\nsaved output\nOUT\nNEW\n>
+previous enabled then clear,3,3,OUT\nOLD\n>,3,3,OUT,3,3,OUT\nNEW\n>
+previous enabled then reset,3,3,OUT\nOLD\n>,3,3,OUT,3,3,OUT\nNEW\n>
+late enable during repaint,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\nNEW\n>
+on during output,3,10,OUT\nOLD\n> RUNNING,4,10,OUT\nOLD\n\n> RUNNING,4,3,OUT\nOLD\nNEW\n>
+no redraw on resize,3,3,OUT\nOLD\n>,3,3,OUT,3,3,OUT
+no redraw no option,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\n\n>
+only 3 visible cells then erase line,3,3,OUT\nOLD\n>,3,3,OUT\nOLD\n>,3,3,OUT\nNEW\n>
+skip to last column cursor only,3,3,OUT\nOLD\n>,3,3,OUT\nOLD\n>,3,3,OUT\nNEW\n>
+skip then write at 80,3,3,OUT\nOLD                                                                            X\n>,4,3,OUT\nOLD\nX\n>,4,3,OUT\nOLD\nNEW\n>
+skip then write at 79,3,3,OUT\nOLD                                                                           X\n>,3,3,OUT\nOLD                                                                           X\n>,3,3,OUT\nNEW\n>
+erase last printed cell,3,3,OUT\nOLD\n>,3,3,OUT\nOLD\n>,3,3,OUT\nNEW\n>
+SGR only after OLD,3,3,OUT\nOLD\n>,3,3,OUT\nOLD\n>,3,3,OUT\nNEW\n>
+ANSI color and space padding,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\nNEW\n>
+repaint climbs two rows,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,3,3,OUT\nNEW\n>
+climb two when no wrap,3,3,OUT\nOLD\n>,3,3,OUT\nOLD\n>,2,3,NEW\n>
+fish suffix unchanged,2,3,~\n❯,3,3,~\n\n❯,3,3,~\n~\n❯
+fish suffix one opt-in,2,3,~\n❯,2,3,,2,3,~\n❯
+fish suffix extra A,2,3,~\n❯,2,3,,2,3,~\n❯
+fish suffix late opt-in,2,3,~\n❯,3,3,~\n\n❯,3,3,~\n~\n❯
+fish suffix early opt-in then off,2,3,~\n❯,3,3,~\n\n❯,3,3,~\n~\n❯

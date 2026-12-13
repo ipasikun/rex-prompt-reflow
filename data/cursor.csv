@@ -1,0 +1,9 @@
+shell,input_x,before_y,before_x,frozen_y,frozen_x,after_y,after_x,paths,displayed_x
+fish,72,2,75,2,75,2,75,1,72
+fish,73,2,76,3,1,4,1,2,73
+fish,77,2,80,3,5,4,5,2,77
+fish,78,3,1,4,1,4,6,2,78
+zsh,72,2,75,2,75,2,75,1,72
+zsh,73,2,76,3,1,4,1,2,73
+zsh,77,2,80,3,5,4,5,2,77
+zsh,78,3,1,3,6,3,6,1,78

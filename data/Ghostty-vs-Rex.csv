@@ -1,0 +1,221 @@
+program,version,test,step,cols,rows,row_before_repaint,col_before_repaint,row_after,col_after,rendered_widths,OSC133_A_payload,Rex_tildes,Rex_arrows
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,0,80,30,,,2,3,80,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,1,88,30,2,3,2,3,88|88,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,2,79,30,2,3,2,3,79|79,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,3,78,30,2,3,2,3,78|78,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,4,76,30,2,3,2,3,76|76,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,5,74,30,2,3,2,3,74|74,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,6,73,30,2,3,2,3,73|73,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,7,71,30,2,3,2,3,71|71,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,8,88,30,2,3,2,3,88|88,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,9,77,30,2,3,2,3,77|77,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,10,70,30,2,3,2,3,70|70,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,11,75,34,2,3,2,3,75|75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,12,106,34,2,3,2,3,106|106,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,13,75,34,2,3,2,3,75|75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,14,106,34,2,3,2,3,106|106,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,15,75,34,2,3,2,3,75|75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,16,106,34,2,3,2,3,106|106,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,17,75,34,2,3,2,3,75|75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,18,75,15,2,3,2,3,75|75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,19,75,34,2,3,2,3,75|75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,20,40,34,2,3,2,3,40|40,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide,21,75,34,2,3,2,3,75|75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,0,80,30,,,2,3,80,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,1,88,30,2,3,2,3,88,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,2,79,30,2,3,2,3,79,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,3,78,30,2,3,2,3,78,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,4,76,30,2,3,2,3,76,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,5,74,30,2,3,2,3,74,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,6,73,30,2,3,2,3,73,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,7,71,30,2,3,2,3,71,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,8,88,30,2,3,2,3,88,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,9,77,30,2,3,2,3,77,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,10,70,30,2,3,2,3,70,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,11,75,34,2,3,2,3,75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,12,106,34,2,3,2,3,106,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,13,75,34,2,3,2,3,75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,14,106,34,2,3,2,3,106,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,15,75,34,2,3,2,3,75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,16,106,34,2,3,2,3,106,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,17,75,34,2,3,2,3,75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,18,75,15,2,3,2,3,75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,19,75,34,2,3,2,3,75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,20,40,34,2,3,2,3,40,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish minimal,21,75,34,2,3,2,3,75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,0,80,30,,,2,3,80,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,1,88,30,2,3,2,3,88,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,2,79,30,2,3,2,3,79,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,3,78,30,2,3,2,3,78,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,4,76,30,2,3,2,3,76,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,5,74,30,2,3,2,3,74,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,6,73,30,2,3,2,3,73,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,7,71,30,2,3,2,3,71,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,8,88,30,2,3,2,3,88,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,9,77,30,2,3,2,3,77,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,10,70,30,2,3,2,3,70,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,11,75,34,2,3,2,3,75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,12,106,34,2,3,2,3,106,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,13,75,34,2,3,2,3,75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,14,106,34,2,3,2,3,106,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,15,75,34,2,3,2,3,75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,16,106,34,2,3,2,3,106,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,17,75,34,2,3,2,3,75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,18,75,15,2,3,2,3,75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,19,75,34,2,3,2,3,75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,20,40,34,2,3,2,3,40,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,zsh + A/B,21,75,34,2,3,2,3,75,click_events=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,0,80,30,,,2,3,80,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,1,88,30,2,3,2,3,88|88,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,2,79,30,2,3,2,3,79|79,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,3,78,30,2,3,2,3,78|78,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,4,76,30,2,3,2,3,76|76,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,5,74,30,2,3,2,3,74|74,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,6,73,30,2,3,2,3,73|73,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,7,71,30,2,3,2,3,71|71,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,8,88,30,2,3,2,3,88|88,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,9,77,30,2,3,2,3,77|77,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,10,70,30,2,3,2,3,70|70,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,11,75,34,2,3,2,3,75|75,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,12,106,34,2,3,2,3,106|106,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,13,75,34,2,3,2,3,75|75,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,14,106,34,2,3,2,3,106|106,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,15,75,34,2,3,2,3,75|75,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,16,106,34,2,3,2,3,106|106,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,17,75,34,2,3,2,3,75|75,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,18,75,15,2,3,2,3,75|75,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,19,75,34,2,3,2,3,75|75,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,20,40,34,2,3,2,3,40|40,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=1,21,75,34,2,3,2,3,75|75,click_events=1;redraw=1,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,0,80,30,,,2,3,80,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,1,88,30,2,3,2,3,88|88,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,2,79,30,3,3,3,3,79|79,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,3,78,30,5,3,5,3,78|78,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,4,76,30,7,3,7,3,76|76,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,5,74,30,9,3,9,3,74|74,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,6,73,30,11,3,11,3,73|73,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,7,71,30,13,3,13,3,71|71,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,8,88,30,8,3,8,3,88|88,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,9,77,30,11,3,11,3,77|77,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,10,70,30,17,3,17,3,70|70,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,11,75,34,14,3,14,3,75|75,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,12,106,34,10,3,10,3,106|106,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,13,75,34,15,3,15,3,75|75,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,14,106,34,11,3,11,3,106|106,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,15,75,34,16,3,16,3,75|75,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,16,106,34,12,3,12,3,106|106,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,17,75,34,17,3,17,3,75|75,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,18,75,15,15,3,15,3,75|75,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,19,75,34,17,3,17,3,75|75,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,20,40,34,25,3,25,3,40|40,click_events=1;redraw=0,,
+Ghostty,1.4.1-main+a5ed303d0,fish+Tide redraw=0,21,75,34,18,3,18,3,75|75,click_events=1;redraw=0,,
+Rex,1.0.2-preview.3,fish+Tide,0,80,30,,,2,3,80,click_events=1,1,1
+Rex,1.0.2-preview.3,fish+Tide,1,88,30,2,3,2,3,88|88,click_events=1,1,1
+Rex,1.0.2-preview.3,fish+Tide,2,79,30,3,3,3,3,79|79,click_events=1,2,1
+Rex,1.0.2-preview.3,fish+Tide,3,78,30,5,3,5,3,78|78,click_events=1,3,1
+Rex,1.0.2-preview.3,fish+Tide,4,76,30,7,3,7,3,76|76,click_events=1,4,1
+Rex,1.0.2-preview.3,fish+Tide,5,74,30,9,3,9,3,74|74,click_events=1,5,1
+Rex,1.0.2-preview.3,fish+Tide,6,73,30,11,3,11,3,73|73,click_events=1,6,1
+Rex,1.0.2-preview.3,fish+Tide,7,71,30,13,3,13,3,71|71,click_events=1,7,1
+Rex,1.0.2-preview.3,fish+Tide,8,88,30,8,3,8,3,88|88,click_events=1,7,1
+Rex,1.0.2-preview.3,fish+Tide,9,77,30,11,3,11,3,77|77,click_events=1,8,1
+Rex,1.0.2-preview.3,fish+Tide,10,70,30,17,3,17,3,70|70,click_events=1,9,1
+Rex,1.0.2-preview.3,fish+Tide,11,75,34,14,3,14,3,75|75,click_events=1,9,1
+Rex,1.0.2-preview.3,fish+Tide,12,106,34,10,3,10,3,106|106,click_events=1,9,1
+Rex,1.0.2-preview.3,fish+Tide,13,75,34,15,3,15,3,75|75,click_events=1,10,1
+Rex,1.0.2-preview.3,fish+Tide,14,106,34,11,3,11,3,106|106,click_events=1,10,1
+Rex,1.0.2-preview.3,fish+Tide,15,75,34,16,3,16,3,75|75,click_events=1,11,1
+Rex,1.0.2-preview.3,fish+Tide,16,106,34,12,3,12,3,106|106,click_events=1,11,1
+Rex,1.0.2-preview.3,fish+Tide,17,75,34,17,3,17,3,75|75,click_events=1,12,1
+Rex,1.0.2-preview.3,fish+Tide,18,75,15,15,3,15,3,75|75,click_events=1,12,1
+Rex,1.0.2-preview.3,fish+Tide,19,75,34,17,3,17,3,75|75,click_events=1,12,1
+Rex,1.0.2-preview.3,fish+Tide,20,40,34,25,3,25,3,40|40,click_events=1,13,1
+Rex,1.0.2-preview.3,fish+Tide,21,75,34,18,3,18,3,75|75,click_events=1,13,1
+Rex,1.0.2-preview.3,fish minimal,0,80,30,,,2,3,80,click_events=1,1,1
+Rex,1.0.2-preview.3,fish minimal,1,88,30,2,3,2,3,88,click_events=1,1,1
+Rex,1.0.2-preview.3,fish minimal,2,79,30,3,3,3,3,79,click_events=1,2,1
+Rex,1.0.2-preview.3,fish minimal,3,78,30,5,3,5,3,78,click_events=1,3,1
+Rex,1.0.2-preview.3,fish minimal,4,76,30,7,3,7,3,76,click_events=1,4,1
+Rex,1.0.2-preview.3,fish minimal,5,74,30,9,3,9,3,74,click_events=1,5,1
+Rex,1.0.2-preview.3,fish minimal,6,73,30,11,3,11,3,73,click_events=1,6,1
+Rex,1.0.2-preview.3,fish minimal,7,71,30,13,3,13,3,71,click_events=1,7,1
+Rex,1.0.2-preview.3,fish minimal,8,88,30,8,3,8,3,88,click_events=1,7,1
+Rex,1.0.2-preview.3,fish minimal,9,77,30,11,3,11,3,77,click_events=1,8,1
+Rex,1.0.2-preview.3,fish minimal,10,70,30,17,3,17,3,70,click_events=1,9,1
+Rex,1.0.2-preview.3,fish minimal,11,75,34,14,3,14,3,75,click_events=1,9,1
+Rex,1.0.2-preview.3,fish minimal,12,106,34,10,3,10,3,106,click_events=1,9,1
+Rex,1.0.2-preview.3,fish minimal,13,75,34,15,3,15,3,75,click_events=1,10,1
+Rex,1.0.2-preview.3,fish minimal,14,106,34,11,3,11,3,106,click_events=1,10,1
+Rex,1.0.2-preview.3,fish minimal,15,75,34,16,3,16,3,75,click_events=1,11,1
+Rex,1.0.2-preview.3,fish minimal,16,106,34,12,3,12,3,106,click_events=1,11,1
+Rex,1.0.2-preview.3,fish minimal,17,75,34,17,3,17,3,75,click_events=1,12,1
+Rex,1.0.2-preview.3,fish minimal,18,75,15,15,3,15,3,75,click_events=1,12,1
+Rex,1.0.2-preview.3,fish minimal,19,75,34,17,3,17,3,75,click_events=1,12,1
+Rex,1.0.2-preview.3,fish minimal,20,40,34,25,3,25,3,40,click_events=1,13,1
+Rex,1.0.2-preview.3,fish minimal,21,75,34,18,3,18,3,75,click_events=1,13,1
+Rex,1.0.2-preview.3,zsh + A/B,0,80,30,,,2,3,80,click_events=1,1,1
+Rex,1.0.2-preview.3,zsh + A/B,1,88,30,2,3,2,3,88,click_events=1,1,1
+Rex,1.0.2-preview.3,zsh + A/B,2,79,30,3,3,3,3,79,click_events=1,2,1
+Rex,1.0.2-preview.3,zsh + A/B,3,78,30,5,3,5,3,78,click_events=1,3,1
+Rex,1.0.2-preview.3,zsh + A/B,4,76,30,7,3,7,3,76,click_events=1,4,1
+Rex,1.0.2-preview.3,zsh + A/B,5,74,30,9,3,9,3,74,click_events=1,5,1
+Rex,1.0.2-preview.3,zsh + A/B,6,73,30,11,3,11,3,73,click_events=1,6,1
+Rex,1.0.2-preview.3,zsh + A/B,7,71,30,13,3,13,3,71,click_events=1,7,1
+Rex,1.0.2-preview.3,zsh + A/B,8,88,30,8,3,8,3,88,click_events=1,7,1
+Rex,1.0.2-preview.3,zsh + A/B,9,77,30,11,3,11,3,77,click_events=1,8,1
+Rex,1.0.2-preview.3,zsh + A/B,10,70,30,17,3,17,3,70,click_events=1,9,1
+Rex,1.0.2-preview.3,zsh + A/B,11,75,34,14,3,14,3,75,click_events=1,9,1
+Rex,1.0.2-preview.3,zsh + A/B,12,106,34,10,3,10,3,106,click_events=1,9,1
+Rex,1.0.2-preview.3,zsh + A/B,13,75,34,15,3,15,3,75,click_events=1,10,1
+Rex,1.0.2-preview.3,zsh + A/B,14,106,34,11,3,11,3,106,click_events=1,10,1
+Rex,1.0.2-preview.3,zsh + A/B,15,75,34,16,3,16,3,75,click_events=1,11,1
+Rex,1.0.2-preview.3,zsh + A/B,16,106,34,12,3,12,3,106,click_events=1,11,1
+Rex,1.0.2-preview.3,zsh + A/B,17,75,34,17,3,17,3,75,click_events=1,12,1
+Rex,1.0.2-preview.3,zsh + A/B,18,75,15,15,3,15,3,75,click_events=1,12,1
+Rex,1.0.2-preview.3,zsh + A/B,19,75,34,17,3,17,3,75,click_events=1,12,1
+Rex,1.0.2-preview.3,zsh + A/B,20,40,34,25,3,25,3,40,click_events=1,13,1
+Rex,1.0.2-preview.3,zsh + A/B,21,75,34,18,3,18,3,75,click_events=1,13,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,0,80,30,,,2,3,80,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,1,88,30,2,3,2,3,88|88,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,2,79,30,2,3,2,3,79|79,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,3,78,30,2,3,2,3,78|78,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,4,76,30,2,3,2,3,76|76,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,5,74,30,2,3,2,3,74|74,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,6,73,30,2,3,2,3,73|73,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,7,71,30,2,3,2,3,71|71,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,8,88,30,2,3,2,3,88|88,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,9,77,30,2,3,2,3,77|77,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,10,70,30,2,3,2,3,70|70,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,11,75,34,2,3,2,3,75|75,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,12,106,34,2,3,2,3,106|106,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,13,75,34,2,3,2,3,75|75,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,14,106,34,2,3,2,3,106|106,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,15,75,34,2,3,2,3,75|75,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,16,106,34,2,3,2,3,106|106,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,17,75,34,2,3,2,3,75|75,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,18,75,15,2,3,2,3,75|75,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,19,75,34,2,3,2,3,75|75,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,20,40,34,2,3,2,3,40|40,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=1,21,75,34,2,3,2,3,75|75,click_events=1;redraw=1,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,0,80,30,,,2,3,80,click_events=1;redraw=0,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,1,88,30,2,3,2,3,88|88,click_events=1;redraw=0,1,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,2,79,30,3,3,3,3,79|79,click_events=1;redraw=0,2,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,3,78,30,5,3,5,3,78|78,click_events=1;redraw=0,3,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,4,76,30,7,3,7,3,76|76,click_events=1;redraw=0,4,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,5,74,30,9,3,9,3,74,click_events=1;redraw=0,5,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,6,73,30,11,3,12,3,74|73|73,click_events=1;redraw=0,7,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,7,71,30,15,3,15,3,71|71,click_events=1;redraw=0,8,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,8,88,30,9,3,9,3,88|88,click_events=1;redraw=0,8,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,9,77,30,12,3,12,3,77|77,click_events=1;redraw=0,9,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,10,70,30,19,3,19,3,70|70,click_events=1;redraw=0,10,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,11,75,34,15,3,15,3,75|75,click_events=1;redraw=0,10,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,12,106,34,11,3,11,3,106|106,click_events=1;redraw=0,10,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,13,75,34,16,3,16,3,75|75,click_events=1;redraw=0,11,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,14,106,34,12,3,12,3,106|106,click_events=1;redraw=0,11,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,15,75,34,17,3,17,3,75|75,click_events=1;redraw=0,12,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,16,106,34,13,3,13,3,106|106,click_events=1;redraw=0,12,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,17,75,34,18,3,18,3,75|75,click_events=1;redraw=0,13,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,18,75,15,15,3,15,3,75|75,click_events=1;redraw=0,13,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,19,75,34,18,3,18,3,75|75,click_events=1;redraw=0,13,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,20,40,34,27,3,27,3,40|40,click_events=1;redraw=0,14,1
+Rex,1.0.2-preview.3,fish+Tide redraw=0,21,75,34,19,3,19,3,75|75,click_events=1;redraw=0,14,1

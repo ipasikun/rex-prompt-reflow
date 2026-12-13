@@ -1,0 +1,43 @@
+id,case,layout,step,state,columns,rows,tilde_count,extra_since_baseline,arrows
+R0,Tide,left sidebar,0,shown,75,34,2,0,1
+R0,Tide,left sidebar,1,hidden,106,34,2,0,1
+R0,Tide,left sidebar,2,shown,75,34,3,1,1
+R0,Tide,left sidebar,3,hidden,106,34,3,1,1
+R0,Tide,left sidebar,4,shown,75,34,4,2,1
+R0,Tide,left sidebar,5,hidden,106,34,4,2,1
+R0,Tide,left sidebar,6,shown,75,34,5,3,1
+R1,Tide + redraw=1,left sidebar,0,shown,75,34,1,0,1
+R1,Tide + redraw=1,left sidebar,1,hidden,106,34,1,0,1
+R1,Tide + redraw=1,left sidebar,2,shown,75,34,1,0,1
+R1,Tide + redraw=1,left sidebar,3,hidden,106,34,1,0,1
+R1,Tide + redraw=1,left sidebar,4,shown,75,34,1,0,1
+R1,Tide + redraw=1,left sidebar,5,hidden,106,34,1,0,1
+R1,Tide + redraw=1,left sidebar,6,shown,75,34,1,0,1
+R2,short prompt,left sidebar,0,shown,75,34,1,0,1
+R2,short prompt,left sidebar,1,hidden,106,34,1,0,1
+R2,short prompt,left sidebar,2,shown,75,34,1,0,1
+R2,short prompt,left sidebar,3,hidden,106,34,1,0,1
+R2,short prompt,left sidebar,4,shown,75,34,1,0,1
+R2,short prompt,left sidebar,5,hidden,106,34,1,0,1
+R2,short prompt,left sidebar,6,shown,75,34,1,0,1
+R3,Tide,right,0,single,75,34,3,0,1
+R3,Tide,right,1,split,35,34,4,1,1
+R3,Tide,right,2,single,75,34,4,1,1
+R3,Tide,right,3,split,35,34,5,2,1
+R3,Tide,right,4,single,75,34,5,2,1
+R3,Tide,right,5,split,35,34,6,3,1
+R3,Tide,right,6,single,75,34,6,3,1
+R4,Tide + redraw=1,right,0,single,75,34,1,0,1
+R4,Tide + redraw=1,right,1,split,35,34,1,0,1
+R4,Tide + redraw=1,right,2,single,75,34,1,0,1
+R4,Tide + redraw=1,right,3,split,35,34,1,0,1
+R4,Tide + redraw=1,right,4,single,75,34,1,0,1
+R4,Tide + redraw=1,right,5,split,35,34,1,0,1
+R4,Tide + redraw=1,right,6,single,75,34,1,0,1
+R5,Tide,below,0,single,75,34,2,0,1
+R5,Tide,below,1,split,75,15,2,0,1
+R5,Tide,below,2,single,75,34,2,0,1
+R5,Tide,below,3,split,75,15,2,0,1
+R5,Tide,below,4,single,75,34,2,0,1
+R5,Tide,below,5,split,75,15,2,0,1
+R5,Tide,below,6,single,75,34,2,0,1

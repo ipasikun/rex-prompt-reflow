@@ -1,0 +1,25 @@
+case,initial_row,initial_col,initial_text,resized_row,resized_col,resized_text,repainted_row,repainted_col,repainted_text,matches_lib
+previous omitted,5,3,prior> ok\nsaved output\nOUT\nOLD\n>,6,3,prior> ok\nsaved output\nOUT\nOLD\n\n>,6,3,prior> ok\nsaved output\nOUT\nOLD\nNEW\n>,1
+previous enabled,5,3,prior> ok\nsaved output\nOUT\nOLD\n>,5,3,prior> ok\nsaved output\nOUT,5,3,prior> ok\nsaved output\nOUT\nNEW\n>,1
+previous enabled then off,5,3,prior> ok\nsaved output\nOUT\nOLD\n>,6,3,prior> ok\nsaved output\nOUT\nOLD\n\n>,6,3,prior> ok\nsaved output\nOUT\nOLD\nNEW\n>,1
+previous disabled then on,5,3,prior> ok\nsaved output\nOUT\nOLD\n>,5,3,prior> ok\nsaved output\nOUT,5,3,prior> ok\nsaved output\nOUT\nNEW\n>,1
+previous enabled then clear,3,3,OUT\nOLD\n>,3,3,OUT,3,3,OUT\nNEW\n>,1
+previous enabled then reset,3,3,OUT\nOLD\n>,3,3,OUT,3,3,OUT\nNEW\n>,1
+late enable during repaint,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\nNEW\n>,1
+on during output,3,10,OUT\nOLD\n> RUNNING,4,10,OUT\nOLD\n\n> RUNNING,4,3,OUT\nOLD\nNEW\n>,1
+no redraw on resize,3,3,OUT\nOLD\n>,3,3,OUT,3,3,OUT,1
+no redraw no option,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\n\n>,1
+only 3 visible cells then erase line,3,3,OUT\nOLD\n>,3,3,OUT\nOLD\n>,3,3,OUT\nNEW\n>,1
+skip to last column cursor only,3,3,OUT\nOLD\n>,3,3,OUT\nOLD\n>,3,3,OUT\nNEW\n>,1
+skip then write at 80,3,3,OUT\nOLD                                                                            X\n>,4,3,OUT\nOLD\nX\n>,4,3,OUT\nOLD\nNEW\n>,1
+skip then write at 79,3,3,OUT\nOLD                                                                           X\n>,3,3,OUT\nOLD                                                                           X\n>,3,3,OUT\nNEW\n>,1
+erase last printed cell,3,3,OUT\nOLD\n>,3,3,OUT\nOLD\n>,3,3,OUT\nNEW\n>,1
+SGR only after OLD,3,3,OUT\nOLD\n>,3,3,OUT\nOLD\n>,3,3,OUT\nNEW\n>,1
+ANSI color and space padding,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,4,3,OUT\nOLD\nNEW\n>,1
+repaint climbs two rows,3,3,OUT\nOLD\n>,4,3,OUT\nOLD\n\n>,3,3,OUT\nNEW\n>,1
+climb two when no wrap,3,3,OUT\nOLD\n>,3,3,OUT\nOLD\n>,2,3,NEW\n>,1
+fish suffix unchanged,2,3,~\n❯,3,3,~\n\n❯,3,3,~\n~\n❯,1
+fish suffix one opt-in,2,3,~\n❯,2,3,,2,3,~\n❯,1
+fish suffix extra A,2,3,~\n❯,2,3,,2,3,~\n❯,1
+fish suffix late opt-in,2,3,~\n❯,3,3,~\n\n❯,3,3,~\n~\n❯,1
+fish suffix early opt-in then off,2,3,~\n❯,3,3,~\n\n❯,3,3,~\n~\n❯,1

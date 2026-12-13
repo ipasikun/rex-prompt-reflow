@@ -1,0 +1,16 @@
+fish
+initial	2	3	~\n❯
+resized	3	3	~\n\n❯
+repainted	3	3	~\n~\n❯
+opt-in only on first A
+initial	2	3	~\n❯
+resized	2	3	
+repainted	2	3	~\n❯
+separate A before first prompt
+initial	2	3	~\n❯
+resized	2	3	
+repainted	2	3	~\n❯
+opt-in then explicit off
+initial	2	3	~\n❯
+resized	3	3	~\n\n❯
+repainted	3	3	~\n~\n❯
