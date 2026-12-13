@@ -1,8 +1,10 @@
 # Rex · Duplicate prompt lines after a resize
 
-[Minimal C example](repro/minimal.c) · [Rex probe](repro/probe.py) · [Run the tests](docs/running.md) · [Measurements](data/) · [macOS comparison](docs/macos.md)
+[Minimal C example](repro/minimal.c) · [Rex probe](repro/probe.py) · [Run the tests](docs/running.md) · [Measurements](data/) · [macOS comparison](docs/macos.md) · [Bash and Nushell](docs/bash-nu/README.md)
 
 Narrowing a Rex pane can leave an old path above a two-line prompt in fish and zsh. **The cursor moves down before the shell repaints.** A program that moves up one row to replace its prompt then misses the old first line.
+
+**Bash and Nushell follow-up.** With a full input row, Nushell can leave a second path when the pane widens again. Plain Bash can repeat the input line while keeping one path. [See the window captures, controls and reproduction steps.](docs/bash-nu/README.md)
 
 A small program reproduces the duplicate without a shell. The screenshots below show one resize from 76 to 75 columns, followed by one repaint. `OUT` is earlier output. The test writes `OLD` and `NEW` so you can see which row survives.
 
@@ -36,7 +38,7 @@ The screenshot and the C example use different widths to show the same one-cell 
 |---|---|---|
 | Show the left sidebar, 106 → 75 columns | One extra path each time, three cycles | [Window captures](docs/sidebar.png) |
 | Open a right split, 75 → 35 columns | Three extra paths in three cycles. A height-only split added none. | [Layout measurements](data/Rex.csv) |
-| Type after `❯ `, then narrow 80 → 75 | With an eight-cell first line, 72 ASCII characters stayed clean. At 73 the insertion point wrapped in both shells. | [Input captures](docs/input.png) · [Cursor positions](data/cursor.csv) |
+| Type after `❯ `, then narrow 80 → 75 | With an eight-cell first line, 72 ASCII characters stayed clean. At 73 the insertion point wrapped in fish and zsh. | [Input captures](docs/input.png) · [Cursor positions](data/cursor.csv) |
 | Add `redraw=1` to fish’s existing A marker before resizing | After ten width changes, one path remained instead of nine. A second marker was unnecessary. | [Relay code](repro/fish_relay.py) · [Counts](data/relay.csv) |
 
 ## What should a new pane assume?
@@ -53,17 +55,20 @@ A separate [reset test](repro/reset_min.c) found that a full reset changed the i
 
 ## Verify the recorded results
 
-These two checks use only Python’s standard library and local data. They do not start Rex or run shell prompts.
+These three checks use only Python’s standard library and local data. They do not start Rex or run shell prompts.
 
 ```sh
 python3 -B checks/verify_results.py
 python3 -B checks/verify_mac.py
+python3 -B checks/verify_shell_cycle.py
 ```
 
 For live testing, review the [run guide](docs/running.md) first. It covers session creation, cleanup, dependencies and the optional shell tests.
 
 ---
 
-**Tested 13 December 2026** · Apple silicon · macOS 27.3 · Rex 1.0.1 (2388) · Rex Server 1.0.2-preview.3 (`b74a3a36`) · fish 4.9.3 · zsh 5.9 · Tide 6.2.1 · Ghostty tip `a5ed303d0`
+**Original tests, 13 December 2026** · Apple silicon · macOS 27.3 · Rex 1.0.1 (2388) · Rex Server 1.0.2-preview.3 (`b74a3a36`) · fish 4.9.3 · zsh 5.9 · Tide 6.2.1 · Ghostty tip `a5ed303d0`
+
+**Follow-up, 13 December 2026** · Rex snapshot 2389 · Bash 3.2.57 and 5.3.20 · Nushell 0.117.0 · same server and Ghostty tip
 
 Independent reproduction by a Rex user. OpenAI Codex assisted with testing and analysis.

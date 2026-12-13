@@ -4,19 +4,21 @@ Start in the repository root. All data needed to review the findings is [availab
 
 | Goal | What runs | Requirements |
 |---|---|---|
-| Check the published data | [Two readers](../checks/) | Python only |
+| Check the published data | [Three checks](../checks/) | Python only |
 | Isolate reflow | [In-memory C example](../repro/minimal.c) | C compiler and libghostty-vt |
 | Reproduce in Rex | [Synthetic PTY child](../repro/probe.py) | Python, local Rex CLI and running local server |
-| Compare real shells | [Interactive probes](../repro/shell_cases.py) | The Rex setup above, fish and macOS zsh |
+| Compare fish and zsh | [Interactive probes](../repro/shell_cases.py) | The Rex setup above, fish and macOS zsh |
+| Compare Bash and Nushell | [Two resize cycles](../repro/shell_cycle.py) | The Rex setup above and the selected shell |
 
 ## Read the evidence offline
 
 ```sh
 python3 -B checks/verify_results.py
 python3 -B checks/verify_mac.py
+python3 -B checks/verify_shell_cycle.py
 ```
 
-The first check compares the recorded results with the width model, shell counts and reference runs. The second checks cursor trajectories and layout changes. These commands only read local files. The original unredacted window captures are excluded.
+The first check compares the recorded results with the width model, shell counts and reference runs. The second checks cursor trajectories and layout changes. The third verifies the Bash and Nushell comparisons, including the sidebar captures. These commands only read local files. The original unredacted window captures are excluded.
 
 ## Build the C examples
 
@@ -54,6 +56,10 @@ The default test requires neither the C library nor an interactive shell. The CL
 80 cells → 79 columns              OUT / OLD / NEW / >
 80 cells → 79 columns, redraw=1    OUT / NEW / >
 ```
+
+## Bash and Nushell
+
+[Run two complete resize cycles](bash-nu/README.md#reproduce-in-a-fresh-pane) to check both the narrowing and widening steps with unsubmitted input.
 
 ## Optional suites
 

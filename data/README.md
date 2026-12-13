@@ -2,7 +2,11 @@
 
 [Back to the report](../README.md) · [How to run the probes](../docs/running.md) · [macOS test conditions](../docs/macos.md)
 
-A **cell** is one terminal column in these ASCII tests. Coordinates start at 1. Screen fields use literal `\n` for row breaks. Empty Ghostty text fields mean that only the cursor position was measured.
+A **cell** is one terminal column in these ASCII tests. Coordinates start at 1. Screen fields use literal `\n` for row breaks. The original Ghostty comparison recorded cursor positions. The later Bash and Nushell tests also sampled the first column.
+
+## Bash and Nushell follow-up
+
+[Results and data dictionary](../docs/bash-nu/README.md) · [Detached Rex](bash-nu/rex.csv) · [Ghostty tip](bash-nu/ghostty-tip.csv) · [Mac sidebar](bash-nu/sidebar.csv)
 
 ## Rex and the standalone library
 
@@ -32,7 +36,7 @@ For an idle prompt starting at column 1, let **L** be the first line’s written
 
 In [the 1.1.0 table](releases/cases-1.1.0.csv) and sweep output, **0 means the option was omitted**. The explicit protocol value `redraw=0` was tested separately. The [small summary](sweep-1.1.0.csv) is easier to view in a browser.
 
-## Real shells
+## Fish and zsh
 
 - [Idle prompts](shells.csv) cover 70 cases in fish, zsh and Tide. All 22 unprotected overflows duplicated the path. The 13 fits and the 35 explicit redraw cases stayed clean.
 - [Repeated resizes](repeated.csv) and [the marker relay](relay.csv) isolate the option from the number of markers. The five relay runs ended with 9, 1, 9, 1 and 9 paths for pass-through, explicit 1, explicit 0, explicit 1 and pass-through. [Captured fish suffixes](fish-trace.txt) show the corresponding buffer states.

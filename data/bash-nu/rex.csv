@@ -1,0 +1,573 @@
+run,shell,mode,padding,typed,test,step,cols,rows,phase,paths,arrows,xs,row,col,optins,markers,text
+pilot-1,bash3,plain,0,0,basic,0,80,24,before,1,1,0,,,,,~\n❯
+pilot-1,bash3,plain,0,0,basic,1,79,24,after,1,1,0,,,,,~\n\n❯
+pilot-1,bash3,plain,0,0,basic,2,78,24,after,1,1,0,,,,,~\n\n❯
+pilot-1,bash3,plain,0,0,basic,3,88,24,after,1,1,0,,,,,~\n❯
+pilot-1,bash3,plain,0,0,basic,4,75,24,after,1,1,0,,,,,~\n\n❯
+pilot-2,bash5,plain,0,0,basic,0,80,24,before,1,1,0,,,,,~\n❯
+pilot-2,bash5,plain,0,0,basic,1,79,24,after,1,1,0,,,,,~\n\n❯
+pilot-2,bash5,plain,0,0,basic,2,78,24,after,1,1,0,,,,,~\n\n❯
+pilot-2,bash5,plain,0,0,basic,3,88,24,after,1,1,0,,,,,~\n❯
+pilot-2,bash5,plain,0,0,basic,4,75,24,after,1,1,0,,,,,~\n\n❯
+pilot-3,bash5,integration,0,0,basic,0,80,24,before,1,1,0,,,,,~\n❯
+pilot-3,bash5,integration,0,0,basic,1,79,24,after,1,1,0,,,,,~\n\n❯
+pilot-3,bash5,integration,0,0,basic,2,78,24,after,1,1,0,,,,,~\n\n❯
+pilot-3,bash5,integration,0,0,basic,3,88,24,after,1,1,0,,,,,~\n❯
+pilot-3,bash5,integration,0,0,basic,4,75,24,after,1,1,0,,,,,~\n\n❯
+pilot-4,nu,plain,0,0,basic,0,80,24,before,1,1,0,,,,,~\n❯
+pilot-4,nu,plain,0,0,basic,1,79,24,after,1,1,0,,,,,~\n\n❯
+pilot-4,nu,plain,0,0,basic,2,78,24,after,1,1,0,,,,,~\n\n❯
+pilot-4,nu,plain,0,0,basic,3,88,24,after,1,1,0,,,,,~\n❯
+pilot-4,nu,plain,0,0,basic,4,75,24,after,1,1,0,,,,,~\n\n❯
+pilot-5,fish,plain,0,0,basic,0,80,24,before,1,1,0,,,,,~\n❯
+pilot-5,fish,plain,0,0,basic,1,79,24,after,2,1,0,,,,,~\n~\n❯
+pilot-5,fish,plain,0,0,basic,2,78,24,after,3,1,0,,,,,~\n\n~\n~\n❯
+pilot-5,fish,plain,0,0,basic,3,88,24,after,3,1,0,,,,,~\n~\n~\n❯
+pilot-5,fish,plain,0,0,basic,4,75,24,after,4,1,0,,,,,~\n\n~\n\n~\n~\n❯
+baseline-1,bash3,plain,0,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-1,bash3,plain,0,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-1,bash3,plain,0,0,series,2,79,24,after,1,1,0,,,,,~\n\n❯
+baseline-1,bash3,plain,0,0,series,3,78,24,after,1,1,0,,,,,~\n\n❯
+baseline-1,bash3,plain,0,0,series,4,76,24,after,1,1,0,,,,,~\n\n❯
+baseline-1,bash3,plain,0,0,series,5,74,24,after,1,1,0,,,,,~\n\n❯
+baseline-1,bash3,plain,0,0,series,6,73,24,after,1,1,0,,,,,~\n\n❯
+baseline-1,bash3,plain,0,0,series,7,71,24,after,1,1,0,,,,,~\n\n❯
+baseline-1,bash3,plain,0,0,series,8,88,24,after,1,1,0,,,,,~\n❯
+baseline-1,bash3,plain,0,0,series,9,77,24,after,1,1,0,,,,,~\n\n❯
+baseline-1,bash3,plain,0,0,series,10,70,24,after,1,1,0,,,,,~\n\n❯
+baseline-2,bash3,plain,8,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-2,bash3,plain,8,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-2,bash3,plain,8,0,series,2,79,24,after,1,1,0,,,,,~\n❯
+baseline-2,bash3,plain,8,0,series,3,78,24,after,1,1,0,,,,,~\n❯
+baseline-2,bash3,plain,8,0,series,4,76,24,after,1,1,0,,,,,~\n❯
+baseline-2,bash3,plain,8,0,series,5,74,24,after,1,1,0,,,,,~\n❯
+baseline-2,bash3,plain,8,0,series,6,73,24,after,1,1,0,,,,,~\n❯
+baseline-2,bash3,plain,8,0,series,7,71,24,after,1,1,0,,,,,~\n❯
+baseline-2,bash3,plain,8,0,series,8,88,24,after,1,1,0,,,,,~\n❯
+baseline-2,bash3,plain,8,0,series,9,77,24,after,1,1,0,,,,,~\n❯
+baseline-2,bash3,plain,8,0,series,10,70,24,after,1,1,0,,,,,~\n❯
+baseline-3,bash3,ab,0,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-3,bash3,ab,0,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-3,bash3,ab,0,0,series,2,79,24,after,1,1,0,,,,,~\n\n❯
+baseline-3,bash3,ab,0,0,series,3,78,24,after,1,1,0,,,,,~\n\n❯
+baseline-3,bash3,ab,0,0,series,4,76,24,after,1,1,0,,,,,~\n\n❯
+baseline-3,bash3,ab,0,0,series,5,74,24,after,1,1,0,,,,,~\n\n❯
+baseline-3,bash3,ab,0,0,series,6,73,24,after,1,1,0,,,,,~\n\n❯
+baseline-3,bash3,ab,0,0,series,7,71,24,after,1,1,0,,,,,~\n\n❯
+baseline-3,bash3,ab,0,0,series,8,88,24,after,1,1,0,,,,,~\n❯
+baseline-3,bash3,ab,0,0,series,9,77,24,after,1,1,0,,,,,~\n\n❯
+baseline-3,bash3,ab,0,0,series,10,70,24,after,1,1,0,,,,,~\n\n❯
+baseline-4,bash3,ab,8,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-4,bash3,ab,8,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-4,bash3,ab,8,0,series,2,79,24,after,1,1,0,,,,,~\n❯
+baseline-4,bash3,ab,8,0,series,3,78,24,after,1,1,0,,,,,~\n❯
+baseline-4,bash3,ab,8,0,series,4,76,24,after,1,1,0,,,,,~\n❯
+baseline-4,bash3,ab,8,0,series,5,74,24,after,1,1,0,,,,,~\n❯
+baseline-4,bash3,ab,8,0,series,6,73,24,after,1,1,0,,,,,~\n❯
+baseline-4,bash3,ab,8,0,series,7,71,24,after,1,1,0,,,,,~\n❯
+baseline-4,bash3,ab,8,0,series,8,88,24,after,1,1,0,,,,,~\n❯
+baseline-4,bash3,ab,8,0,series,9,77,24,after,1,1,0,,,,,~\n❯
+baseline-4,bash3,ab,8,0,series,10,70,24,after,1,1,0,,,,,~\n❯
+baseline-5,bash3,on,0,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-5,bash3,on,0,0,series,1,88,24,after,0,1,0,,,,,\n❯
+baseline-5,bash3,on,0,0,series,2,79,24,after,0,1,0,,,,,\n❯
+baseline-5,bash3,on,0,0,series,3,78,24,after,0,1,0,,,,,\n❯
+baseline-5,bash3,on,0,0,series,4,76,24,after,0,1,0,,,,,\n❯
+baseline-5,bash3,on,0,0,series,5,74,24,after,0,1,0,,,,,\n❯
+baseline-5,bash3,on,0,0,series,6,73,24,after,0,1,0,,,,,\n❯
+baseline-5,bash3,on,0,0,series,7,71,24,after,0,1,0,,,,,\n❯
+baseline-5,bash3,on,0,0,series,8,88,24,after,0,1,0,,,,,\n❯
+baseline-5,bash3,on,0,0,series,9,77,24,after,0,1,0,,,,,\n❯
+baseline-5,bash3,on,0,0,series,10,70,24,after,0,1,0,,,,,\n❯
+baseline-6,bash3,on,8,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-6,bash3,on,8,0,series,1,88,24,after,0,1,0,,,,,\n❯
+baseline-6,bash3,on,8,0,series,2,79,24,after,0,1,0,,,,,\n❯
+baseline-6,bash3,on,8,0,series,3,78,24,after,0,1,0,,,,,\n❯
+baseline-6,bash3,on,8,0,series,4,76,24,after,0,1,0,,,,,\n❯
+baseline-6,bash3,on,8,0,series,5,74,24,after,0,1,0,,,,,\n❯
+baseline-6,bash3,on,8,0,series,6,73,24,after,0,1,0,,,,,\n❯
+baseline-6,bash3,on,8,0,series,7,71,24,after,0,1,0,,,,,\n❯
+baseline-6,bash3,on,8,0,series,8,88,24,after,0,1,0,,,,,\n❯
+baseline-6,bash3,on,8,0,series,9,77,24,after,0,1,0,,,,,\n❯
+baseline-6,bash3,on,8,0,series,10,70,24,after,0,1,0,,,,,\n❯
+baseline-7,bash5,plain,0,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-7,bash5,plain,0,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-7,bash5,plain,0,0,series,2,79,24,after,1,1,0,,,,,~\n\n❯
+baseline-7,bash5,plain,0,0,series,3,78,24,after,1,1,0,,,,,~\n\n❯
+baseline-7,bash5,plain,0,0,series,4,76,24,after,1,1,0,,,,,~\n\n❯
+baseline-7,bash5,plain,0,0,series,5,74,24,after,1,1,0,,,,,~\n\n❯
+baseline-7,bash5,plain,0,0,series,6,73,24,after,1,1,0,,,,,~\n\n❯
+baseline-7,bash5,plain,0,0,series,7,71,24,after,1,1,0,,,,,~\n\n❯
+baseline-7,bash5,plain,0,0,series,8,88,24,after,1,1,0,,,,,~\n❯
+baseline-7,bash5,plain,0,0,series,9,77,24,after,1,1,0,,,,,~\n\n❯
+baseline-7,bash5,plain,0,0,series,10,70,24,after,1,1,0,,,,,~\n\n❯
+baseline-8,bash5,plain,8,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-8,bash5,plain,8,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-8,bash5,plain,8,0,series,2,79,24,after,1,1,0,,,,,~\n❯
+baseline-8,bash5,plain,8,0,series,3,78,24,after,1,1,0,,,,,~\n❯
+baseline-8,bash5,plain,8,0,series,4,76,24,after,1,1,0,,,,,~\n❯
+baseline-8,bash5,plain,8,0,series,5,74,24,after,1,1,0,,,,,~\n❯
+baseline-8,bash5,plain,8,0,series,6,73,24,after,1,1,0,,,,,~\n❯
+baseline-8,bash5,plain,8,0,series,7,71,24,after,1,1,0,,,,,~\n❯
+baseline-8,bash5,plain,8,0,series,8,88,24,after,1,1,0,,,,,~\n❯
+baseline-8,bash5,plain,8,0,series,9,77,24,after,1,1,0,,,,,~\n❯
+baseline-8,bash5,plain,8,0,series,10,70,24,after,1,1,0,,,,,~\n❯
+baseline-9,bash5,ab,0,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-9,bash5,ab,0,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-9,bash5,ab,0,0,series,2,79,24,after,1,1,0,,,,,~\n\n❯
+baseline-9,bash5,ab,0,0,series,3,78,24,after,1,1,0,,,,,~\n\n❯
+baseline-9,bash5,ab,0,0,series,4,76,24,after,1,1,0,,,,,~\n\n❯
+baseline-9,bash5,ab,0,0,series,5,74,24,after,1,1,0,,,,,~\n\n❯
+baseline-9,bash5,ab,0,0,series,6,73,24,after,1,1,0,,,,,~\n\n❯
+baseline-9,bash5,ab,0,0,series,7,71,24,after,1,1,0,,,,,~\n\n❯
+baseline-9,bash5,ab,0,0,series,8,88,24,after,1,1,0,,,,,~\n❯
+baseline-9,bash5,ab,0,0,series,9,77,24,after,1,1,0,,,,,~\n\n❯
+baseline-9,bash5,ab,0,0,series,10,70,24,after,1,1,0,,,,,~\n\n❯
+baseline-10,bash5,ab,8,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-10,bash5,ab,8,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-10,bash5,ab,8,0,series,2,79,24,after,1,1,0,,,,,~\n❯
+baseline-10,bash5,ab,8,0,series,3,78,24,after,1,1,0,,,,,~\n❯
+baseline-10,bash5,ab,8,0,series,4,76,24,after,1,1,0,,,,,~\n❯
+baseline-10,bash5,ab,8,0,series,5,74,24,after,1,1,0,,,,,~\n❯
+baseline-10,bash5,ab,8,0,series,6,73,24,after,1,1,0,,,,,~\n❯
+baseline-10,bash5,ab,8,0,series,7,71,24,after,1,1,0,,,,,~\n❯
+baseline-10,bash5,ab,8,0,series,8,88,24,after,1,1,0,,,,,~\n❯
+baseline-10,bash5,ab,8,0,series,9,77,24,after,1,1,0,,,,,~\n❯
+baseline-10,bash5,ab,8,0,series,10,70,24,after,1,1,0,,,,,~\n❯
+baseline-11,bash5,integration,0,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-11,bash5,integration,0,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-11,bash5,integration,0,0,series,2,79,24,after,1,1,0,,,,,~\n\n❯
+baseline-11,bash5,integration,0,0,series,3,78,24,after,1,1,0,,,,,~\n\n❯
+baseline-11,bash5,integration,0,0,series,4,76,24,after,1,1,0,,,,,~\n\n❯
+baseline-11,bash5,integration,0,0,series,5,74,24,after,1,1,0,,,,,~\n\n❯
+baseline-11,bash5,integration,0,0,series,6,73,24,after,1,1,0,,,,,~\n\n❯
+baseline-11,bash5,integration,0,0,series,7,71,24,after,1,1,0,,,,,~\n\n❯
+baseline-11,bash5,integration,0,0,series,8,88,24,after,1,1,0,,,,,~\n❯
+baseline-11,bash5,integration,0,0,series,9,77,24,after,1,1,0,,,,,~\n\n❯
+baseline-11,bash5,integration,0,0,series,10,70,24,after,1,1,0,,,,,~\n\n❯
+baseline-12,bash5,integration,8,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-12,bash5,integration,8,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-12,bash5,integration,8,0,series,2,79,24,after,1,1,0,,,,,~\n❯
+baseline-12,bash5,integration,8,0,series,3,78,24,after,1,1,0,,,,,~\n❯
+baseline-12,bash5,integration,8,0,series,4,76,24,after,1,1,0,,,,,~\n❯
+baseline-12,bash5,integration,8,0,series,5,74,24,after,1,1,0,,,,,~\n❯
+baseline-12,bash5,integration,8,0,series,6,73,24,after,1,1,0,,,,,~\n❯
+baseline-12,bash5,integration,8,0,series,7,71,24,after,1,1,0,,,,,~\n❯
+baseline-12,bash5,integration,8,0,series,8,88,24,after,1,1,0,,,,,~\n❯
+baseline-12,bash5,integration,8,0,series,9,77,24,after,1,1,0,,,,,~\n❯
+baseline-12,bash5,integration,8,0,series,10,70,24,after,1,1,0,,,,,~\n❯
+baseline-13,bash5,on,0,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-13,bash5,on,0,0,series,1,88,24,after,0,1,0,,,,,\n❯
+baseline-13,bash5,on,0,0,series,2,79,24,after,0,1,0,,,,,\n❯
+baseline-13,bash5,on,0,0,series,3,78,24,after,0,1,0,,,,,\n❯
+baseline-13,bash5,on,0,0,series,4,76,24,after,0,1,0,,,,,\n❯
+baseline-13,bash5,on,0,0,series,5,74,24,after,0,1,0,,,,,\n❯
+baseline-13,bash5,on,0,0,series,6,73,24,after,0,1,0,,,,,\n❯
+baseline-13,bash5,on,0,0,series,7,71,24,after,0,1,0,,,,,\n❯
+baseline-13,bash5,on,0,0,series,8,88,24,after,0,1,0,,,,,\n❯
+baseline-13,bash5,on,0,0,series,9,77,24,after,0,1,0,,,,,\n❯
+baseline-13,bash5,on,0,0,series,10,70,24,after,0,1,0,,,,,\n❯
+baseline-14,bash5,on,8,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-14,bash5,on,8,0,series,1,88,24,after,0,1,0,,,,,\n❯
+baseline-14,bash5,on,8,0,series,2,79,24,after,0,1,0,,,,,\n❯
+baseline-14,bash5,on,8,0,series,3,78,24,after,0,1,0,,,,,\n❯
+baseline-14,bash5,on,8,0,series,4,76,24,after,0,1,0,,,,,\n❯
+baseline-14,bash5,on,8,0,series,5,74,24,after,0,1,0,,,,,\n❯
+baseline-14,bash5,on,8,0,series,6,73,24,after,0,1,0,,,,,\n❯
+baseline-14,bash5,on,8,0,series,7,71,24,after,0,1,0,,,,,\n❯
+baseline-14,bash5,on,8,0,series,8,88,24,after,0,1,0,,,,,\n❯
+baseline-14,bash5,on,8,0,series,9,77,24,after,0,1,0,,,,,\n❯
+baseline-14,bash5,on,8,0,series,10,70,24,after,0,1,0,,,,,\n❯
+baseline-15,nu,plain,0,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-15,nu,plain,0,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-15,nu,plain,0,0,series,2,79,24,after,1,1,0,,,,,~\n\n❯
+baseline-15,nu,plain,0,0,series,3,78,24,after,1,1,0,,,,,~\n\n❯
+baseline-15,nu,plain,0,0,series,4,76,24,after,1,1,0,,,,,~\n\n❯
+baseline-15,nu,plain,0,0,series,5,74,24,after,1,1,0,,,,,~\n\n❯
+baseline-15,nu,plain,0,0,series,6,73,24,after,1,1,0,,,,,~\n\n❯
+baseline-15,nu,plain,0,0,series,7,71,24,after,1,1,0,,,,,~\n\n❯
+baseline-15,nu,plain,0,0,series,8,88,24,after,1,1,0,,,,,~\n❯
+baseline-15,nu,plain,0,0,series,9,77,24,after,1,1,0,,,,,~\n\n❯
+baseline-15,nu,plain,0,0,series,10,70,24,after,1,1,0,,,,,~\n\n❯
+baseline-16,nu,plain,8,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-16,nu,plain,8,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-16,nu,plain,8,0,series,2,79,24,after,1,1,0,,,,,~\n❯
+baseline-16,nu,plain,8,0,series,3,78,24,after,1,1,0,,,,,~\n❯
+baseline-16,nu,plain,8,0,series,4,76,24,after,1,1,0,,,,,~\n❯
+baseline-16,nu,plain,8,0,series,5,74,24,after,1,1,0,,,,,~\n❯
+baseline-16,nu,plain,8,0,series,6,73,24,after,1,1,0,,,,,~\n❯
+baseline-16,nu,plain,8,0,series,7,71,24,after,1,1,0,,,,,~\n❯
+baseline-16,nu,plain,8,0,series,8,88,24,after,1,1,0,,,,,~\n❯
+baseline-16,nu,plain,8,0,series,9,77,24,after,1,1,0,,,,,~\n❯
+baseline-16,nu,plain,8,0,series,10,70,24,after,1,1,0,,,,,~\n❯
+baseline-17,nu,none,0,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-17,nu,none,0,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-17,nu,none,0,0,series,2,79,24,after,1,1,0,,,,,~\n\n❯
+baseline-17,nu,none,0,0,series,3,78,24,after,1,1,0,,,,,~\n\n❯
+baseline-17,nu,none,0,0,series,4,76,24,after,1,1,0,,,,,~\n\n❯
+baseline-17,nu,none,0,0,series,5,74,24,after,1,1,0,,,,,~\n\n❯
+baseline-17,nu,none,0,0,series,6,73,24,after,1,1,0,,,,,~\n\n❯
+baseline-17,nu,none,0,0,series,7,71,24,after,1,1,0,,,,,~\n\n❯
+baseline-17,nu,none,0,0,series,8,88,24,after,1,1,0,,,,,~\n❯
+baseline-17,nu,none,0,0,series,9,77,24,after,1,1,0,,,,,~\n\n❯
+baseline-17,nu,none,0,0,series,10,70,24,after,1,1,0,,,,,~\n\n❯
+baseline-18,nu,none,8,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-18,nu,none,8,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-18,nu,none,8,0,series,2,79,24,after,1,1,0,,,,,~\n❯
+baseline-18,nu,none,8,0,series,3,78,24,after,1,1,0,,,,,~\n❯
+baseline-18,nu,none,8,0,series,4,76,24,after,1,1,0,,,,,~\n❯
+baseline-18,nu,none,8,0,series,5,74,24,after,1,1,0,,,,,~\n❯
+baseline-18,nu,none,8,0,series,6,73,24,after,1,1,0,,,,,~\n❯
+baseline-18,nu,none,8,0,series,7,71,24,after,1,1,0,,,,,~\n❯
+baseline-18,nu,none,8,0,series,8,88,24,after,1,1,0,,,,,~\n❯
+baseline-18,nu,none,8,0,series,9,77,24,after,1,1,0,,,,,~\n❯
+baseline-18,nu,none,8,0,series,10,70,24,after,1,1,0,,,,,~\n❯
+baseline-19,fish,plain,0,0,series,0,80,24,before,1,1,0,,,,,~\n❯
+baseline-19,fish,plain,0,0,series,1,88,24,after,1,1,0,,,,,~\n❯
+baseline-19,fish,plain,0,0,series,2,79,24,after,2,1,0,,,,,~\n~\n❯
+baseline-19,fish,plain,0,0,series,3,78,24,after,3,1,0,,,,,~\n\n~\n~\n❯
+baseline-19,fish,plain,0,0,series,4,76,24,after,4,1,0,,,,,~\n\n~\n\n~\n~\n❯
+baseline-19,fish,plain,0,0,series,5,74,24,after,5,1,0,,,,,~\n\n~\n\n~\n\n~\n~\n❯
+baseline-19,fish,plain,0,0,series,6,73,24,after,6,1,0,,,,,~\n\n~\n\n~\n\n~\n\n~\n~\n❯
+baseline-19,fish,plain,0,0,series,7,71,24,after,7,1,0,,,,,~\n\n~\n\n~\n\n~\n\n~\n\n~\n~\n❯
+baseline-19,fish,plain,0,0,series,8,88,24,after,7,1,0,,,,,~\n~\n~\n~\n~\n~\n~\n❯
+baseline-19,fish,plain,0,0,series,9,77,24,after,8,1,0,,,,,~\n\n~\n\n~\n~\n~\n~\n~\n~\n❯
+baseline-19,fish,plain,0,0,series,10,70,24,after,9,1,0,,,,,~\n\n~\n\n~\n\n~\n\n~\n\n~\n\n~\n\n~\n~\n❯
+extra-1,bash3,plain,78,0,boundary,0,80,24,before,1,1,0,,,,,~\n❯
+extra-1,bash3,plain,78,0,boundary,1,79,24,after,1,1,0,,,,,~\n❯
+extra-1,bash3,plain,78,0,boundary,2,78,24,after,1,1,0,,,,,~\n❯
+extra-1,bash3,plain,78,0,boundary,3,77,24,after,1,1,0,,,,,~\n\n❯
+extra-2,bash3,plain,79,0,boundary,0,80,24,before,1,1,0,,,,,~\n❯
+extra-2,bash3,plain,79,0,boundary,1,79,24,after,1,1,0,,,,,~\n❯
+extra-2,bash3,plain,79,0,boundary,2,78,24,after,1,1,0,,,,,~\n\n❯
+extra-2,bash3,plain,79,0,boundary,3,77,24,after,1,1,0,,,,,~\n\n❯
+extra-3,bash3,plain,80,0,boundary,0,80,24,before,1,1,0,,,,,~\n❯
+extra-3,bash3,plain,80,0,boundary,1,79,24,after,1,1,0,,,,,~\n\n❯
+extra-3,bash3,plain,80,0,boundary,2,78,24,after,1,1,0,,,,,~\n\n❯
+extra-3,bash3,plain,80,0,boundary,3,77,24,after,1,1,0,,,,,~\n\n❯
+extra-4,bash3,plain,8,72,input,0,80,24,before,1,1,72,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-4,bash3,plain,8,72,input,1,75,24,after,1,1,72,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-5,bash3,plain,8,73,input,0,80,24,before,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-5,bash3,plain,8,73,input,1,75,24,after,1,2,146,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-6,bash3,plain,8,74,input,0,80,24,before,1,1,74,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-6,bash3,plain,8,74,input,1,75,24,after,1,2,147,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+extra-7,bash3,plain,0,0,panels,0,80,24,before,1,1,0,,,,,~\n❯
+extra-7,bash3,plain,0,0,panels,1,106,24,after,1,1,0,,,,,~\n❯
+extra-7,bash3,plain,0,0,panels,2,75,24,after,1,1,0,,,,,~\n\n❯
+extra-7,bash3,plain,0,0,panels,3,106,24,after,1,1,0,,,,,~\n❯
+extra-7,bash3,plain,0,0,panels,4,75,24,after,1,1,0,,,,,~\n\n❯
+extra-7,bash3,plain,0,0,panels,5,35,24,after,1,1,0,,,,,~\n\n\n❯
+extra-7,bash3,plain,0,0,panels,6,75,24,after,1,1,0,,,,,~\n\n❯
+extra-7,bash3,plain,0,0,panels,7,35,24,after,1,1,0,,,,,~\n\n\n❯
+extra-7,bash3,plain,0,0,panels,8,75,24,after,1,1,0,,,,,~\n\n❯
+extra-7,bash3,plain,0,0,panels,9,75,15,after,1,1,0,,,,,~\n\n❯
+extra-7,bash3,plain,0,0,panels,10,75,24,after,1,1,0,,,,,~\n\n❯
+extra-8,bash5,plain,78,0,boundary,0,80,24,before,1,1,0,,,,,~\n❯
+extra-8,bash5,plain,78,0,boundary,1,79,24,after,1,1,0,,,,,~\n❯
+extra-8,bash5,plain,78,0,boundary,2,78,24,after,1,1,0,,,,,~\n❯
+extra-8,bash5,plain,78,0,boundary,3,77,24,after,1,1,0,,,,,~\n\n❯
+extra-9,bash5,plain,79,0,boundary,0,80,24,before,1,1,0,,,,,~\n❯
+extra-9,bash5,plain,79,0,boundary,1,79,24,after,1,1,0,,,,,~\n❯
+extra-9,bash5,plain,79,0,boundary,2,78,24,after,1,1,0,,,,,~\n\n❯
+extra-9,bash5,plain,79,0,boundary,3,77,24,after,1,1,0,,,,,~\n\n❯
+extra-10,bash5,plain,80,0,boundary,0,80,24,before,1,1,0,,,,,~\n❯
+extra-10,bash5,plain,80,0,boundary,1,79,24,after,1,1,0,,,,,~\n\n❯
+extra-10,bash5,plain,80,0,boundary,2,78,24,after,1,1,0,,,,,~\n\n❯
+extra-10,bash5,plain,80,0,boundary,3,77,24,after,1,1,0,,,,,~\n\n❯
+extra-11,bash5,plain,8,72,input,0,80,24,before,1,1,72,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-11,bash5,plain,8,72,input,1,75,24,after,1,1,72,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-12,bash5,plain,8,73,input,0,80,24,before,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-12,bash5,plain,8,73,input,1,75,24,after,1,2,146,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-13,bash5,plain,8,74,input,0,80,24,before,1,1,74,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-13,bash5,plain,8,74,input,1,75,24,after,1,2,147,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+extra-14,bash5,plain,0,0,panels,0,80,24,before,1,1,0,,,,,~\n❯
+extra-14,bash5,plain,0,0,panels,1,106,24,after,1,1,0,,,,,~\n❯
+extra-14,bash5,plain,0,0,panels,2,75,24,after,1,1,0,,,,,~\n\n❯
+extra-14,bash5,plain,0,0,panels,3,106,24,after,1,1,0,,,,,~\n❯
+extra-14,bash5,plain,0,0,panels,4,75,24,after,1,1,0,,,,,~\n\n❯
+extra-14,bash5,plain,0,0,panels,5,35,24,after,1,1,0,,,,,~\n\n\n❯
+extra-14,bash5,plain,0,0,panels,6,75,24,after,1,1,0,,,,,~\n\n❯
+extra-14,bash5,plain,0,0,panels,7,35,24,after,1,1,0,,,,,~\n\n\n❯
+extra-14,bash5,plain,0,0,panels,8,75,24,after,1,1,0,,,,,~\n\n❯
+extra-14,bash5,plain,0,0,panels,9,75,15,after,1,1,0,,,,,~\n\n❯
+extra-14,bash5,plain,0,0,panels,10,75,24,after,1,1,0,,,,,~\n\n❯
+extra-15,bash5,integration,78,0,boundary,0,80,24,before,1,1,0,,,,,~\n❯
+extra-15,bash5,integration,78,0,boundary,1,79,24,after,1,1,0,,,,,~\n❯
+extra-15,bash5,integration,78,0,boundary,2,78,24,after,1,1,0,,,,,~\n❯
+extra-15,bash5,integration,78,0,boundary,3,77,24,after,1,1,0,,,,,~\n\n❯
+extra-16,bash5,integration,79,0,boundary,0,80,24,before,1,1,0,,,,,~\n❯
+extra-16,bash5,integration,79,0,boundary,1,79,24,after,1,1,0,,,,,~\n❯
+extra-16,bash5,integration,79,0,boundary,2,78,24,after,1,1,0,,,,,~\n\n❯
+extra-16,bash5,integration,79,0,boundary,3,77,24,after,1,1,0,,,,,~\n\n❯
+extra-17,bash5,integration,80,0,boundary,0,80,24,before,1,1,0,,,,,~\n❯
+extra-17,bash5,integration,80,0,boundary,1,79,24,after,1,1,0,,,,,~\n\n❯
+extra-17,bash5,integration,80,0,boundary,2,78,24,after,1,1,0,,,,,~\n\n❯
+extra-17,bash5,integration,80,0,boundary,3,77,24,after,1,1,0,,,,,~\n\n❯
+extra-18,bash5,integration,8,72,input,0,80,24,before,1,1,72,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-18,bash5,integration,8,72,input,1,75,24,after,1,1,72,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-19,bash5,integration,8,73,input,0,80,24,before,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-19,bash5,integration,8,73,input,1,75,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-20,bash5,integration,8,74,input,0,80,24,before,1,1,74,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-20,bash5,integration,8,74,input,1,75,24,after,1,1,74,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+extra-21,bash5,integration,0,0,panels,0,80,24,before,1,1,0,,,,,~\n❯
+extra-21,bash5,integration,0,0,panels,1,106,24,after,1,1,0,,,,,~\n❯
+extra-21,bash5,integration,0,0,panels,2,75,24,after,1,1,0,,,,,~\n\n❯
+extra-21,bash5,integration,0,0,panels,3,106,24,after,1,1,0,,,,,~\n❯
+extra-21,bash5,integration,0,0,panels,4,75,24,after,1,1,0,,,,,~\n\n❯
+extra-21,bash5,integration,0,0,panels,5,35,24,after,1,1,0,,,,,~\n\n\n❯
+extra-21,bash5,integration,0,0,panels,6,75,24,after,1,1,0,,,,,~\n\n❯
+extra-21,bash5,integration,0,0,panels,7,35,24,after,1,1,0,,,,,~\n\n\n❯
+extra-21,bash5,integration,0,0,panels,8,75,24,after,1,1,0,,,,,~\n\n❯
+extra-21,bash5,integration,0,0,panels,9,75,15,after,1,1,0,,,,,~\n\n❯
+extra-21,bash5,integration,0,0,panels,10,75,24,after,1,1,0,,,,,~\n\n❯
+extra-22,nu,plain,78,0,boundary,0,80,24,before,1,1,0,,,,,~\n❯
+extra-22,nu,plain,78,0,boundary,1,79,24,after,1,1,0,,,,,~\n❯
+extra-22,nu,plain,78,0,boundary,2,78,24,after,1,1,0,,,,,~\n❯
+extra-22,nu,plain,78,0,boundary,3,77,24,after,1,1,0,,,,,~\n\n❯
+extra-23,nu,plain,79,0,boundary,0,80,24,before,1,1,0,,,,,~\n❯
+extra-23,nu,plain,79,0,boundary,1,79,24,after,1,1,0,,,,,~\n❯
+extra-23,nu,plain,79,0,boundary,2,78,24,after,1,1,0,,,,,~\n\n❯
+extra-23,nu,plain,79,0,boundary,3,77,24,after,1,1,0,,,,,~\n\n❯
+extra-24,nu,plain,80,0,boundary,0,80,24,before,1,1,0,,,,,~\n❯
+extra-24,nu,plain,80,0,boundary,1,79,24,after,1,1,0,,,,,~\n\n❯
+extra-24,nu,plain,80,0,boundary,2,78,24,after,1,1,0,,,,,~\n\n❯
+extra-24,nu,plain,80,0,boundary,3,77,24,after,1,1,0,,,,,~\n\n❯
+extra-25,nu,plain,8,72,input,0,80,24,before,1,1,72,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-25,nu,plain,8,72,input,1,75,24,after,1,1,72,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-26,nu,plain,8,73,input,0,80,24,before,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-26,nu,plain,8,73,input,1,75,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-27,nu,plain,8,74,input,0,80,24,before,1,1,74,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+extra-27,nu,plain,8,74,input,1,75,24,after,1,1,74,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+extra-28,nu,plain,0,0,panels,0,80,24,before,1,1,0,,,,,~\n❯
+extra-28,nu,plain,0,0,panels,1,106,24,after,1,1,0,,,,,~\n❯
+extra-28,nu,plain,0,0,panels,2,75,24,after,1,1,0,,,,,~\n\n❯
+extra-28,nu,plain,0,0,panels,3,106,24,after,1,1,0,,,,,~\n❯
+extra-28,nu,plain,0,0,panels,4,75,24,after,1,1,0,,,,,~\n\n❯
+extra-28,nu,plain,0,0,panels,5,35,24,after,1,1,0,,,,,~\n\n\n❯
+extra-28,nu,plain,0,0,panels,6,75,24,after,1,1,0,,,,,~\n\n❯
+extra-28,nu,plain,0,0,panels,7,35,24,after,1,1,0,,,,,~\n\n\n❯
+extra-28,nu,plain,0,0,panels,8,75,24,after,1,1,0,,,,,~\n\n❯
+extra-28,nu,plain,0,0,panels,9,75,15,after,1,1,0,,,,,~\n\n❯
+extra-28,nu,plain,0,0,panels,10,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-2,bash3,plain,8,73,return,0,80,24,before,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-2,bash3,plain,8,73,return,1,75,24,after,1,2,146,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-2,bash3,plain,8,73,return,2,80,24,after,1,2,76,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx❯ xxx
+confirm-2,bash3,plain,8,73,return,3,75,24,after,1,2,146,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-2,bash3,plain,8,73,return,4,80,24,after,1,2,76,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx❯ xxx
+confirm-3,bash3,plain,80,0,return,0,80,24,before,1,1,0,,,,,~\n❯
+confirm-3,bash3,plain,80,0,return,1,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-3,bash3,plain,80,0,return,2,80,24,after,1,1,0,,,,,~\n❯
+confirm-3,bash3,plain,80,0,return,3,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-3,bash3,plain,80,0,return,4,80,24,after,1,1,0,,,,,~\n❯
+confirm-4,bash3,plain,8,73,return,0,80,24,before,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-4,bash3,plain,8,73,return,1,75,24,after,1,2,146,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-4,bash3,plain,8,73,return,2,80,24,after,1,2,76,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx❯ xxx
+confirm-4,bash3,plain,8,73,return,3,75,24,after,1,2,146,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-4,bash3,plain,8,73,return,4,80,24,after,1,2,76,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx❯ xxx
+confirm-5,bash3,plain,80,0,return,0,80,24,before,1,1,0,,,,,~\n❯
+confirm-5,bash3,plain,80,0,return,1,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-5,bash3,plain,80,0,return,2,80,24,after,1,1,0,,,,,~\n❯
+confirm-5,bash3,plain,80,0,return,3,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-5,bash3,plain,80,0,return,4,80,24,after,1,1,0,,,,,~\n❯
+confirm-7,bash5,plain,8,73,return,0,80,24,before,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-7,bash5,plain,8,73,return,1,75,24,after,1,2,146,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-7,bash5,plain,8,73,return,2,80,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-7,bash5,plain,8,73,return,3,75,24,after,1,2,146,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-7,bash5,plain,8,73,return,4,80,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-8,bash5,plain,80,0,return,0,80,24,before,1,1,0,,,,,~\n❯
+confirm-8,bash5,plain,80,0,return,1,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-8,bash5,plain,80,0,return,2,80,24,after,1,1,0,,,,,~\n❯
+confirm-8,bash5,plain,80,0,return,3,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-8,bash5,plain,80,0,return,4,80,24,after,1,1,0,,,,,~\n❯
+confirm-9,bash5,plain,8,73,return,0,80,24,before,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-9,bash5,plain,8,73,return,1,75,24,after,1,2,146,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-9,bash5,plain,8,73,return,2,80,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-9,bash5,plain,8,73,return,3,75,24,after,1,2,146,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-9,bash5,plain,8,73,return,4,80,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-10,bash5,plain,80,0,return,0,80,24,before,1,1,0,,,,,~\n❯
+confirm-10,bash5,plain,80,0,return,1,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-10,bash5,plain,80,0,return,2,80,24,after,1,1,0,,,,,~\n❯
+confirm-10,bash5,plain,80,0,return,3,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-10,bash5,plain,80,0,return,4,80,24,after,1,1,0,,,,,~\n❯
+confirm-12,bash5,integration,8,73,return,0,80,24,before,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-12,bash5,integration,8,73,return,1,75,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-12,bash5,integration,8,73,return,2,80,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-12,bash5,integration,8,73,return,3,75,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-12,bash5,integration,8,73,return,4,80,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-13,bash5,integration,80,0,return,0,80,24,before,1,1,0,,,,,~\n❯
+confirm-13,bash5,integration,80,0,return,1,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-13,bash5,integration,80,0,return,2,80,24,after,1,1,0,,,,,~\n❯
+confirm-13,bash5,integration,80,0,return,3,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-13,bash5,integration,80,0,return,4,80,24,after,1,1,0,,,,,~\n❯
+confirm-14,bash5,integration,8,73,return,0,80,24,before,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-14,bash5,integration,8,73,return,1,75,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-14,bash5,integration,8,73,return,2,80,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-14,bash5,integration,8,73,return,3,75,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-14,bash5,integration,8,73,return,4,80,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-15,bash5,integration,80,0,return,0,80,24,before,1,1,0,,,,,~\n❯
+confirm-15,bash5,integration,80,0,return,1,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-15,bash5,integration,80,0,return,2,80,24,after,1,1,0,,,,,~\n❯
+confirm-15,bash5,integration,80,0,return,3,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-15,bash5,integration,80,0,return,4,80,24,after,1,1,0,,,,,~\n❯
+confirm-16,nu,plain,8,73,return,0,80,24,before,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-16,nu,plain,8,73,return,1,75,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-16,nu,plain,8,73,return,2,80,24,after,2,1,73,,,,,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-16,nu,plain,8,73,return,3,75,24,after,2,1,73,,,,,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-16,nu,plain,8,73,return,4,80,24,after,3,1,73,,,,,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-17,nu,plain,80,0,return,0,80,24,before,1,1,0,,,,,~\n❯
+confirm-17,nu,plain,80,0,return,1,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-17,nu,plain,80,0,return,2,80,24,after,1,1,0,,,,,~\n❯
+confirm-17,nu,plain,80,0,return,3,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-17,nu,plain,80,0,return,4,80,24,after,1,1,0,,,,,~\n❯
+confirm-18,nu,plain,8,73,return,0,80,24,before,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-18,nu,plain,8,73,return,1,75,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-18,nu,plain,8,73,return,2,80,24,after,2,1,73,,,,,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-18,nu,plain,8,73,return,3,75,24,after,2,1,73,,,,,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-18,nu,plain,8,73,return,4,80,24,after,3,1,73,,,,,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+confirm-19,nu,plain,80,0,return,0,80,24,before,1,1,0,,,,,~\n❯
+confirm-19,nu,plain,80,0,return,1,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-19,nu,plain,80,0,return,2,80,24,after,1,1,0,,,,,~\n❯
+confirm-19,nu,plain,80,0,return,3,75,24,after,1,1,0,,,,,~\n\n❯
+confirm-19,nu,plain,80,0,return,4,80,24,after,1,1,0,,,,,~\n❯
+rex-margin-1,nu,plain,8,78,margin,0,80,24,before,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-1,nu,plain,8,78,margin,1,60,24,after,2,1,78,,,,,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxxxxxxxxxxxxxxxxxx
+rex-margin-1,nu,plain,8,78,margin,2,80,24,after,2,1,78,,,,,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-1,nu,plain,8,78,margin,3,60,24,after,3,1,78,,,,,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxxxxxxxxxxxxxxxxxx
+rex-margin-1,nu,plain,8,78,margin,4,80,24,after,3,1,78,,,,,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-2,nu,plain,8,78,margin,0,80,24,before,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-2,nu,plain,8,78,margin,1,75,24,after,2,1,78,,,,,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxxx
+rex-margin-2,nu,plain,8,78,margin,2,80,24,after,2,1,78,,,,,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-2,nu,plain,8,78,margin,3,75,24,after,3,1,78,,,,,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxxx
+rex-margin-2,nu,plain,8,78,margin,4,80,24,after,3,1,78,,,,,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-3,nu,plain,8,78,margin,0,80,24,before,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-3,nu,plain,8,78,margin,1,79,24,after,2,1,78,,,,,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+rex-margin-3,nu,plain,8,78,margin,2,80,24,after,2,1,78,,,,,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-3,nu,plain,8,78,margin,3,79,24,after,3,1,78,,,,,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+rex-margin-3,nu,plain,8,78,margin,4,80,24,after,3,1,78,,,,,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-4,nu,plain,8,78,margin,0,80,24,before,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-4,nu,plain,8,78,margin,1,79,24,after,2,1,78,,,,,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+rex-margin-4,nu,plain,8,78,margin,2,80,24,after,2,1,78,,,,,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-4,nu,plain,8,78,margin,3,79,24,after,3,1,78,,,,,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+rex-margin-4,nu,plain,8,78,margin,4,80,24,after,3,1,78,,,,,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-5,nu,plain,1,73,margin,0,80,24,before,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-5,nu,plain,1,73,margin,1,75,24,after,1,1,73,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-5,nu,plain,1,73,margin,2,80,24,after,2,1,73,,,,,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-5,nu,plain,1,73,margin,3,75,24,after,2,1,73,,,,,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-5,nu,plain,1,73,margin,4,80,24,after,3,1,73,,,,,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-6,bash3,plain,8,78,margin,0,80,24,before,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-6,bash3,plain,8,78,margin,1,79,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+rex-margin-6,bash3,plain,8,78,margin,2,80,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-6,bash3,plain,8,78,margin,3,79,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+rex-margin-6,bash3,plain,8,78,margin,4,80,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-7,bash3,plain,8,78,margin,0,80,24,before,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-7,bash3,plain,8,78,margin,1,75,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxxx
+rex-margin-7,bash3,plain,8,78,margin,2,80,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-7,bash3,plain,8,78,margin,3,75,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxxx
+rex-margin-7,bash3,plain,8,78,margin,4,80,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-8,bash5,plain,8,78,margin,0,80,24,before,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-8,bash5,plain,8,78,margin,1,79,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+rex-margin-8,bash5,plain,8,78,margin,2,80,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-8,bash5,plain,8,78,margin,3,79,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+rex-margin-8,bash5,plain,8,78,margin,4,80,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-9,bash5,plain,8,78,margin,0,80,24,before,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-9,bash5,plain,8,78,margin,1,75,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxxx
+rex-margin-9,bash5,plain,8,78,margin,2,80,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-9,bash5,plain,8,78,margin,3,75,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxxx
+rex-margin-9,bash5,plain,8,78,margin,4,80,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-10,bash5,integration,8,78,margin,0,80,24,before,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-10,bash5,integration,8,78,margin,1,79,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+rex-margin-10,bash5,integration,8,78,margin,2,80,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-10,bash5,integration,8,78,margin,3,79,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+rex-margin-10,bash5,integration,8,78,margin,4,80,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-11,bash5,integration,8,78,margin,0,80,24,before,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-11,bash5,integration,8,78,margin,1,75,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxxx
+rex-margin-11,bash5,integration,8,78,margin,2,80,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+rex-margin-11,bash5,integration,8,78,margin,3,75,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxxx
+rex-margin-11,bash5,integration,8,78,margin,4,80,24,after,1,1,78,,,,,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-1,nu,plain,8,73,relay,0,80,,before,1,1,73,2,76,0,74,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-1,nu,plain,8,73,relay,1,75,,frozen,1,1,73,3,1,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-1,nu,plain,8,73,relay,1,75,,after,1,1,73,3,1,0,1,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-1,nu,plain,8,73,relay,2,80,,frozen,1,1,73,3,1,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-1,nu,plain,8,73,relay,2,80,,after,2,1,73,3,76,0,1,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-1,nu,plain,8,73,relay,3,75,,frozen,2,1,73,4,1,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-1,nu,plain,8,73,relay,3,75,,after,2,1,73,4,1,0,1,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-1,nu,plain,8,73,relay,4,80,,frozen,2,1,73,4,1,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-1,nu,plain,8,73,relay,4,80,,after,3,1,73,4,76,0,1,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-2,nu,on,8,73,relay,0,80,,before,1,1,73,2,76,74,74,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-2,nu,on,8,73,relay,1,75,,frozen,0,0,0,2,75,0,0,
+nu_cycle-2,nu,on,8,73,relay,1,75,,after,1,1,73,3,1,1,1,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-2,nu,on,8,73,relay,2,80,,frozen,0,0,0,3,1,0,0,
+nu_cycle-2,nu,on,8,73,relay,2,80,,after,1,1,73,3,76,1,1,\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-2,nu,on,8,73,relay,3,75,,frozen,0,0,0,3,75,0,0,
+nu_cycle-2,nu,on,8,73,relay,3,75,,after,1,1,73,3,1,1,1,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-2,nu,on,8,73,relay,4,80,,frozen,0,0,0,3,1,0,0,
+nu_cycle-2,nu,on,8,73,relay,4,80,,after,1,1,73,3,76,1,1,\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-3,nu,none,8,73,relay,0,80,,before,1,1,73,2,76,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-3,nu,none,8,73,relay,1,75,,frozen,1,1,73,3,1,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-3,nu,none,8,73,relay,1,75,,after,1,1,73,3,1,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-3,nu,none,8,73,relay,2,80,,frozen,1,1,73,3,1,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-3,nu,none,8,73,relay,2,80,,after,2,1,73,3,76,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-3,nu,none,8,73,relay,3,75,,frozen,2,1,73,4,1,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-3,nu,none,8,73,relay,3,75,,after,2,1,73,4,1,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-3,nu,none,8,73,relay,4,80,,frozen,2,1,73,4,1,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-3,nu,none,8,73,relay,4,80,,after,3,1,73,4,76,0,0,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-4,nu,plain,8,72,direct,0,80,,before,1,1,72,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-4,nu,plain,8,72,direct,1,75,,after,1,1,72,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-4,nu,plain,8,72,direct,2,80,,after,1,1,72,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-4,nu,plain,8,72,direct,3,75,,after,1,1,72,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-4,nu,plain,8,72,direct,4,80,,after,1,1,72,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-5,nu,plain,8,73,direct,0,80,,before,1,1,73,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-5,nu,plain,8,73,direct,1,75,,after,1,1,73,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-5,nu,plain,8,73,direct,2,80,,after,2,1,73,,,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-5,nu,plain,8,73,direct,3,75,,after,2,1,73,,,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-5,nu,plain,8,73,direct,4,80,,after,3,1,73,,,0,0,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-6,nu,plain,8,74,direct,0,80,,before,1,1,74,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-6,nu,plain,8,74,direct,1,75,,after,1,1,74,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+nu_cycle-6,nu,plain,8,74,direct,2,80,,after,1,1,74,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-6,nu,plain,8,74,direct,3,75,,after,1,1,74,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+nu_cycle-6,nu,plain,8,74,direct,4,80,,after,1,1,74,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-7,nu,plain,8,57,direct,0,80,,before,1,1,57,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-7,nu,plain,8,57,direct,1,60,,after,1,1,57,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-7,nu,plain,8,57,direct,2,80,,after,1,1,57,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-7,nu,plain,8,57,direct,3,60,,after,1,1,57,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-7,nu,plain,8,57,direct,4,80,,after,1,1,57,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-8,nu,plain,8,58,direct,0,80,,before,1,1,58,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-8,nu,plain,8,58,direct,1,60,,after,1,1,58,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-8,nu,plain,8,58,direct,2,80,,after,2,1,58,,,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-8,nu,plain,8,58,direct,3,60,,after,2,1,58,,,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-8,nu,plain,8,58,direct,4,80,,after,3,1,58,,,0,0,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-9,nu,plain,8,59,direct,0,80,,before,1,1,59,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-9,nu,plain,8,59,direct,1,60,,after,1,1,59,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+nu_cycle-9,nu,plain,8,59,direct,2,80,,after,1,1,59,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-9,nu,plain,8,59,direct,3,60,,after,1,1,59,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+nu_cycle-9,nu,plain,8,59,direct,4,80,,after,1,1,59,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-10,nu,plain,8,76,direct,0,80,,before,1,1,76,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-10,nu,plain,8,76,direct,1,79,,after,1,1,76,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-10,nu,plain,8,76,direct,2,80,,after,1,1,76,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-10,nu,plain,8,76,direct,3,79,,after,1,1,76,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-10,nu,plain,8,76,direct,4,80,,after,1,1,76,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-11,nu,plain,8,77,direct,0,80,,before,1,1,77,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-11,nu,plain,8,77,direct,1,79,,after,1,1,77,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-11,nu,plain,8,77,direct,2,80,,after,2,1,77,,,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-11,nu,plain,8,77,direct,3,79,,after,2,1,77,,,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-11,nu,plain,8,77,direct,4,80,,after,3,1,77,,,0,0,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-12,nu,plain,8,78,direct,0,80,,before,1,1,78,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-12,nu,plain,8,78,direct,1,79,,after,2,1,78,,,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+nu_cycle-12,nu,plain,8,78,direct,2,80,,after,2,1,78,,,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-12,nu,plain,8,78,direct,3,79,,after,3,1,78,,,0,0,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nx
+nu_cycle-12,nu,plain,8,78,direct,4,80,,after,3,1,78,,,0,0,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-13,nu,none,8,73,direct,0,80,,before,1,1,73,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-13,nu,none,8,73,direct,1,75,,after,1,1,73,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-13,nu,none,8,73,direct,2,80,,after,2,1,73,,,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-13,nu,none,8,73,direct,3,75,,after,2,1,73,,,0,0,~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-13,nu,none,8,73,direct,4,80,,after,3,1,73,,,0,0,~\n~\n~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-14,nu,plain,8,75,direct,0,80,,before,1,1,75,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-14,nu,plain,8,75,direct,1,75,,after,1,1,75,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxx
+nu_cycle-14,nu,plain,8,75,direct,2,80,,after,1,1,75,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-14,nu,plain,8,75,direct,3,75,,after,1,1,75,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxx
+nu_cycle-14,nu,plain,8,75,direct,4,80,,after,1,1,75,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-15,nu,plain,8,77,direct,0,80,,before,1,1,77,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-15,nu,plain,8,77,direct,1,75,,after,1,1,77,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxx
+nu_cycle-15,nu,plain,8,77,direct,2,80,,after,1,1,77,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+nu_cycle-15,nu,plain,8,77,direct,3,75,,after,1,1,77,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxx
+nu_cycle-15,nu,plain,8,77,direct,4,80,,after,1,1,77,,,0,0,~\n❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
