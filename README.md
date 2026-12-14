@@ -1,12 +1,12 @@
 # Rex · Duplicate prompt lines after a resize
 
-[Minimal C example](repro/minimal.c) · [Rex probe](repro/probe.py) · [Run the tests](docs/running.md) · [Measurements](data/) · [macOS comparison](docs/macos.md) · [Bash and Nushell](docs/bash-nu/README.md)
+[Full report (PDF, 8 pages)](docs/Rex-prompt-reflow-v2.pdf) · [Minimal C example](repro/minimal.c) · [Run the tests](docs/running.md) · [Measurements](data/) · [Bash and Nushell](docs/bash-nu/README.md)
 
 Narrowing a Rex pane can leave an old path above a two-line prompt in fish and zsh. **The cursor moves down before the shell repaints.** A program that moves up one row to replace its prompt then misses the old first line.
 
 **Bash and Nushell follow-up.** With a full input row, Nushell can leave a second path when the pane widens again. Plain Bash can repeat the input line while keeping one path. [See the window captures, controls and reproduction steps.](docs/bash-nu/README.md)
 
-A small program reproduces the duplicate without a shell. The screenshots below show one resize from 76 to 75 columns, followed by one repaint. `OUT` is earlier output. The test writes `OLD` and `NEW` so you can see which row survives.
+The [Rex probe](repro/probe.py) reproduces the duplicate without a shell. The screenshots below show one resize from 76 to 75 columns, followed by one repaint. `OUT` is earlier output. The test writes `OLD` and `NEW` so you can see which row survives.
 
 ![Three Rex captures after narrowing to 75 columns. Omitting the redraw option with 76 written cells leaves OLD above NEW. Enabling redraw or writing only 75 cells leaves NEW alone.](docs/reflow.png)
 

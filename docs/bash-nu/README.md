@@ -1,6 +1,6 @@
 # Nushell repeats the path. Bash can repeat the input.
 
-[Main report](../../README.md) · [Run the probe](../../repro/shell_cycle.py) · [Rex data](../../data/bash-nu/rex.csv) · [Ghostty data](../../data/bash-nu/ghostty-tip.csv) · [Sidebar data](../../data/bash-nu/sidebar.csv)
+[Full report (PDF)](../Rex-prompt-reflow-v2.pdf) · [Overview](../../README.md) · [Run the probe](../../repro/shell_cycle.py) · [Rex data](../../data/bash-nu/rex.csv) · [Ghostty data](../../data/bash-nu/ghostty-tip.csv) · [Sidebar data](../../data/bash-nu/sidebar.csv)
 
 With **73 unsubmitted characters** in a two-line Nushell prompt, the first copy appeared when I widened a Rex pane back to 80 columns. A test that stops after narrowing to 75 misses it. Bash kept one path, but in a plain shell the second line appeared twice.
 
